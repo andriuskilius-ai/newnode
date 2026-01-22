@@ -1,0 +1,26 @@
+{
+  "name": "1.1",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "casual": "^1.6.2",
+    "express": "^5.2.1",
+    "nodemon": "^3.1.11",
+    "uuid": "^13.0.0"
+  },
+  "keywords": [],
+  "devDependencies": {
+    "@eslint/js": "^9.39.2",
+    "eslint": "^9.39.2",
+    "globals": "^17.0.0"
+  }
+}
